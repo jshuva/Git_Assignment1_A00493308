@@ -1,6 +1,9 @@
 Germany 
 France 
-Italy
+Italy 
+USA 
+Canada 
+Mexico 
 Japan 
 China 
 India
